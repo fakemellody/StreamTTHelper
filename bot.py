@@ -9,7 +9,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
 import os
-TOKEN = os.getenv("BOT_TOKEN", "ТВОЙ_ТОКЕН_СЮДА")
+TOKEN = os.getenv("BOT_TOKEN", "8810170673:AAEh1bLTU_OdJ_bGhfrLqcvCRVXDceYwisc")
 
 logging.basicConfig(level=logging.INFO)
 bot = Bot(token=TOKEN)
